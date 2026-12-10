@@ -50,7 +50,7 @@ if menu == "Inicio y Plan":
  tab1, tab2, tab3 = st.tabs(["Dias 1-30", "Dias 31-60", "Dias 61-90"])
 
  with tab1:
- st.markdown("""
+     st.markdown("""
  **Mes 1 - Fundamentos**
  - Organiza tu espacio de trabajo
  - Practica con 5-10 productos de prueba
